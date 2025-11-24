@@ -169,7 +169,7 @@ int main(){
     deleteatpos(0);
     deleteatpos(1);
     deleteatpos(4);
-
+    cout<<"The final list is: ";
     dis();
     return 0;
 }
